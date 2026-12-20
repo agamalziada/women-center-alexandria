@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Des terres pour le fonds Tahya Misr en 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#378ADD;--coral:#D85A30;--teal:#1D9E75;--amber:#BA7517;--gray:#888780;--bg:#fff;--fg:#2c2c2a;--muted:#5f5e5a;--soft:#f1efe8;--line:#e3e1d9;--track:#efede6;--coral-t:#faece7;--coral-d:#993C1D;--teal-t:#e3f3ec;--teal-d:#0F6E50;--amber-t:#fbf0de;--amber-d:#7A4C0D;--blue-t:#e6f0fb;--blue-d:#1F5F9E;--tx:-50%;}
+html[dir=rtl]{--tx:50%;}
+@media(prefers-color-scheme:dark){:root{--blue:#85B7EB;--coral:#F0997B;--teal:#5DCAA5;--amber:#FAC775;--gray:#a3a198;--bg:#1a1a18;--fg:#d3d1c7;--muted:#b4b2a9;--soft:#2c2c2a;--line:#3a3a37;--track:#2c2c2a;--coral-t:#3a2620;--coral-d:#F5B9A3;--teal-t:#1b3029;--teal-d:#8FDCC0;--amber-t:#382d1c;--amber-d:#FAD9A0;--blue-t:#1d2939;--blue-d:#A9CCF2;}}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"Tajawal",sans-serif;background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;}
+#root{padding:clamp(12px,3vw,20px);}
+.hdr{border-inline-start:3px solid #D85A30;padding-inline-start:10px;margin-bottom:10px;}
+.tag{font-size:clamp(9px,2vw,10px);font-weight:700;letter-spacing:.06em;color:var(--gray);margin-bottom:2px;}
+.ttl{font-size:clamp(13px,3.5vw,15px);font-weight:700;line-height:1.4;margin-bottom:2px;}
+.sub{font-size:clamp(11px,2.5vw,12px);color:var(--muted);line-height:1.5;}
+.callout{background:var(--soft);border-inline-start:3px solid #D85A30;padding:8px 11px;font-size:clamp(11px,2.5vw,12px);color:var(--muted);line-height:1.6;margin:9px 0 12px;font-style:italic;}
+.src{font-size:clamp(9px,2vw,10px);color:var(--gray);margin-top:10px;line-height:1.5;}
+.ins{border-inline-start:3px solid var(--coral);background:var(--coral-t);color:var(--coral-d);padding:9px 12px;border-radius:6px;font-size:clamp(10.5px,2.5vw,11.5px);line-height:1.65;margin-top:12px;font-weight:500;}
+.ins.amber{border-color:var(--amber);background:var(--amber-t);color:var(--amber-d);}
+.ins.teal{border-color:var(--teal);background:var(--teal-t);color:var(--teal-d);}
+.ins.blue{border-color:var(--blue);background:var(--blue-t);color:var(--blue-d);}
+.note{font-size:clamp(9.5px,2.2vw,10.5px);color:var(--muted);line-height:1.6;margin-top:9px;}
+.sec{font-size:clamp(10.5px,2.6vw,11.5px);font-weight:700;margin:4px 0 9px;display:flex;align-items:center;gap:6px;}
+.sec:before{content:"";flex:0 0 auto;width:8px;height:8px;border-radius:2px;background:#D85A30;}
+.gap{height:14px;}
+.lg{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:clamp(9.5px,2.2vw,10.5px);color:var(--muted);margin-top:6px;}
+.lg span{display:inline-flex;align-items:center;gap:5px;}
+.sw{width:12px;height:8px;border-radius:2px;display:inline-block;flex:0 0 auto;}
+.hatch{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.5) 0 2px,transparent 2px 5px);}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;}
+.hb-row{margin-bottom:clamp(8px,2vw,10px);}
+.hb-lab{display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 7px;margin-bottom:3px;line-height:1.35;}
+.hb-n{font-weight:700;font-size:clamp(10.5px,2.6vw,12px);}
+.hb-s{font-size:clamp(9px,2.2vw,10px);color:var(--muted);}
+.hb-bar{display:flex;align-items:center;gap:8px;}
+.hb-tw{position:relative;flex:1;}
+.hb-track{position:relative;height:clamp(11px,2.6vw,13px);background:var(--track);border-radius:3px;overflow:hidden;}
+.hb-f{position:absolute;top:0;bottom:0;width:0;border-radius:3px;transition:width 1s cubic-bezier(.2,.7,.2,1);}
+.hb-ref{position:absolute;top:-5px;bottom:-5px;width:0;border-inline-start:1.5px dashed var(--fg);opacity:.6;}
+.hb-mk{position:absolute;top:-3px;bottom:-3px;width:0;border-inline-start:2.5px solid var(--fg);}
+.hb-v{flex:0 0 auto;min-width:4.8em;font-weight:800;font-size:clamp(11px,2.8vw,13px);text-align:end;}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+.tile{border-radius:8px;padding:clamp(9px,2.5vw,12px);background:var(--soft);}
+.tile .big{font-size:clamp(20px,5.5vw,26px);font-weight:800;line-height:1.1;}
+.tile .lb{font-size:clamp(10px,2.4vw,11px);margin-top:4px;line-height:1.45;}
+.tile .sm{font-size:clamp(9px,2.1vw,10px);color:var(--muted);margin-top:4px;line-height:1.4;}
+.pop{opacity:0;transition:opacity .5s ease;}
+.cols{display:grid;grid-template-rows:auto auto auto auto;grid-auto-flow:column;grid-auto-columns:minmax(0,120px);justify-content:center;column-gap:clamp(14px,5vw,34px);padding-top:6px;text-align:center;}
+.col{display:contents;}
+.col-v{font-size:clamp(17px,4.6vw,21px);font-weight:800;line-height:1.15;margin-bottom:5px;align-self:end;}
+.col-a{position:relative;height:clamp(120px,32vw,160px);border-bottom:1.5px solid var(--line);}
+.col-f{position:absolute;bottom:0;left:16%;right:16%;height:0;border-radius:5px 5px 0 0;transition:height 1s cubic-bezier(.2,.7,.2,1);}
+.col-na{position:absolute;bottom:0;left:16%;right:16%;border:1.5px dashed var(--gray);border-bottom:none;border-radius:5px 5px 0 0;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:var(--gray);}
+.col-l{font-size:clamp(10.5px,2.6vw,12px);font-weight:700;margin-top:6px;}
+.col-s{font-size:clamp(9px,2.1vw,10px);color:var(--muted);line-height:1.35;margin-top:2px;}
+.stk{display:flex;height:28px;border-radius:5px;overflow:hidden;background:var(--track);}
+.stk>div{width:0;height:100%;display:flex;align-items:center;justify-content:center;font-size:clamp(9px,2.2vw,10.5px);font-weight:800;color:#fff;transition:width 1s cubic-bezier(.2,.7,.2,1);overflow:hidden;white-space:nowrap;}
+
+.cgw-row{display:flex;flex-wrap:wrap;gap:10px 14px;}
+.cgw{flex:1 1 90px;min-width:0;}
+.g3w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+@media(max-width:420px){.g3w{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.stl{display:flex;justify-content:space-between;gap:8px;font-size:clamp(10.5px,2.6vw,11.5px);margin:10px 0 4px;font-weight:700;}
+.tbl{width:100%;border-collapse:collapse;font-size:clamp(10px,2.5vw,11.5px);margin-top:12px;}
+.tbl th{padding:7px 6px;font-weight:700;border-bottom:2px solid var(--line);text-align:center;}
+.tbl th:first-child,.tbl td:first-child{text-align:start;}
+.tbl td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:center;}
+.tbl tr:last-child td{border-bottom:none;}
+.tbl b{font-weight:800;}
+.bl{margin-top:10px;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:7px 10px;align-items:center;font-size:clamp(10.5px,2.6vw,11.5px);}
+.bl .sw{width:11px;height:11px;}
+.bl .v{font-weight:800;text-align:end;white-space:nowrap;}
+.bl .p{color:var(--muted);text-align:end;min-width:3.2em;}
+.bl .hr{grid-column:1/-1;height:0;border-top:1px dashed var(--line);margin:1px 0;}
+.sb{position:relative;}
+.sb-r{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr) 5.4em;gap:8px;align-items:center;padding:6px 0;}
+.sb-l{font-size:clamp(10.5px,2.6vw,11.5px);line-height:1.3;font-weight:700;}
+.sb-l small{display:block;font-weight:400;color:var(--muted);font-size:clamp(9px,2.1vw,10px);}
+.sb-tw{position:relative;height:16px;direction:ltr;}
+.sb-t{position:absolute;inset:0;background:var(--track);border-radius:3px;overflow:hidden;}
+.sb-f{position:absolute;top:0;bottom:0;width:0;transition:width 1s cubic-bezier(.2,.7,.2,1);}
+.sb-v{font-weight:800;font-size:clamp(11px,2.8vw,12.5px);text-align:end;line-height:1.2;}
+.sb-v small{display:block;font-weight:600;font-size:clamp(9px,2.1vw,10px);}
+.sb-ov{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr) 5.4em;gap:8px;pointer-events:none;z-index:2;}
+.sb-oc{position:relative;}
+.sb-z{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px solid var(--fg);z-index:2;}
+.sb-zl{position:absolute;top:-2px;transform:translateX(-50%);font-size:clamp(9px,2.1vw,10px);font-weight:800;white-space:nowrap;background:var(--bg);padding:0 4px;}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px;margin-top:8px;}
+@media(max-width:520px){.kv{grid-template-columns:1fr;}}
+.kv-r{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:clamp(10.5px,2.6vw,11.5px);}
+.kv-r:last-child{border-bottom:none;}
+.kv-r b{font-weight:800;white-space:nowrap;font-size:clamp(11.5px,2.9vw,13px);}
+.tl3{display:flex;margin-top:6px;}
+.tl3>div{flex:1;text-align:center;position:relative;padding-top:18px;}
+.tl3>div:before{content:"";position:absolute;top:7px;inset-inline-start:0;inset-inline-end:0;height:2px;background:var(--line);}
+.tl3>div:after{content:"";position:absolute;top:2px;inset-inline-start:50%;transform:translateX(var(--tx));width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid var(--bg);}
+.tl3 b{display:block;font-size:clamp(10.5px,2.6vw,12px);color:var(--c);}
+.tl3 span{display:block;font-size:clamp(9px,2.1vw,10px);color:var(--muted);line-height:1.35;padding:0 3px;}
+</style>
+</head>
+<body><div id="root">
+  <div class="hdr"><p class="tag">Zawia3 · Graphique 3 sur 3</p><p class="ttl">Des terres pour le fonds Tahya Misr en 2026</p><p class="sub">Superficies attribuées, ou dont l'attribution a été approuvée, au fonds (en feddans)</p></div>
+  
+  <div class="hb-row"><div class="hb-lab"><span class="hb-n">Route Le Caire-oasis de Bahariya</span><span class="hb-s">approbation du Conseil des ministres · juin 2026</span></div><div class="hb-bar"><div class="hb-tw"><div class="hb-track"><div class="hb-f" style="inset-inline-start:0;background-color:var(--blue);transition-delay:0ms" data-w="100.00%"></div></div></div><span class="hb-v" style="color:var(--blue)"><span dir="ltr" class="ltr">73 085,58</span></span></div></div><div class="hb-row"><div class="hb-lab"><span class="hb-n">Gizeh · première parcelle</span><span class="hb-s">décret présidentiel · janvier 2026 · extension de la cité de production médiatique</span></div><div class="hb-bar"><div class="hb-tw"><div class="hb-track"><div class="hb-f" style="inset-inline-start:0;background-color:var(--blue);transition-delay:90ms" data-w="5.77%"></div></div></div><span class="hb-v" style="color:var(--blue)"><span dir="ltr" class="ltr">4 218,05</span></span></div></div><div class="hb-row"><div class="hb-lab"><span class="hb-n">Gizeh · deuxième parcelle</span><span class="hb-s">décret présidentiel · janvier 2026</span></div><div class="hb-bar"><div class="hb-tw"><div class="hb-track"><div class="hb-f" style="inset-inline-start:0;background-color:var(--blue);transition-delay:180ms" data-w="0.80%"></div></div></div><span class="hb-v" style="color:var(--blue)"><span dir="ltr" class="ltr">272,76</span></span></div></div><div class="hb-row"><div class="hb-lab"><span class="hb-n">Le Caire</span><span class="hb-s">approbation du Conseil des ministres · 17 juin 2026 · environ 9 600 m²</span></div><div class="hb-bar"><div class="hb-tw"><div class="hb-track"><div class="hb-f" style="inset-inline-start:0;background-color:var(--gray);transition-delay:270ms" data-w="0.80%"></div></div></div><span class="hb-v" style="color:var(--gray)"><span dir="ltr" class="ltr">2,28</span></span></div></div><div class="hb-row"><div class="hb-lab"><span class="hb-n">Alexandrie · Raml Station</span><span class="hb-s">décret présidentiel 492 · 15 novembre 2026 · siège du Centre africain de santé des femmes</span></div><div class="hb-bar"><div class="hb-tw"><div class="hb-track"><div class="hb-f" style="inset-inline-start:0;background-color:var(--coral);transition-delay:360ms" data-w="0.80%"></div></div></div><span class="hb-v" style="color:var(--coral)"><span dir="ltr" class="ltr">0,79</span></span></div></div><div class="g2" style="margin-top:12px"><div class="tile pop" style="transition-delay:0ms;"><div class="big" style="color:var(--blue)"><span dir="ltr" class="ltr">77 579</span> <span style="font-size:.5em">feddans</span></div><div class="lb">total des cinq superficies</div><div class="sm">calcul de Zawia3</div></div><div class="tile pop" style="transition-delay:120ms;"><div class="big" style="color:var(--coral)"><span dir="ltr" class="ltr">0,79</span> <span style="font-size:.5em">feddan</span></div><div class="lb">le site du centre à Raml Station</div><div class="sm">environ 0,001 % du total</div></div></div><div class="ins ">Le terrain de Raml Station est la plus petite de ces attributions, mais la seule occupée par un bâtiment historique offrant un service de santé public sur la corniche d'Alexandrie.</div><p class="note">Barres à échelle linéaire ; les plus petites reçoivent une largeur minimale pour rester visibles. Les terrains du décret présidentiel 283 de 2025 ne sont pas inclus.</p>
+  <p class="src">Source : El-Watan ; Masrawy ; Al-Mal ; Shbabbek ; Journal officiel</p>
+</div>
+<script>
+(function(){setTimeout(function(){var a=document.querySelectorAll("[data-w]");for(var i=0;i<a.length;i++){a[i].style.width=a[i].getAttribute("data-w");}var b=document.querySelectorAll("[data-h]");for(var j=0;j<b.length;j++){b[j].style.height=b[j].getAttribute("data-h");}var c=document.querySelectorAll(".pop");for(var k=0;k<c.length;k++){c[k].style.opacity="1";}},180);})();
+(function(){function notify(){var h=document.getElementById("root").offsetHeight;window.parent.postMessage({type:"chartResize",height:h},"*");}
+setTimeout(notify,1400);window.addEventListener("resize",notify);
+try{new ResizeObserver(function(){setTimeout(notify,80);}).observe(document.body);}catch(e){}})();
+</script></body></html>
